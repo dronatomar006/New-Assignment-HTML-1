@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GenZ Market Zone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">GenZ Market Zone</h1>
+    <p class="subtitle">Smart shopping for the next generation</p>
+
+    <!-- FILTER SECTION -->
+    <div class="filter-box">
+
+        <div class="filter-group">
+            <label>Sort By</label>
+            <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+                <option value="az">Name: A to Z</option>
+                <option value="za">Name: Z to A</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Category</label>
+            <select id="categorySelect">
+                <option value="all">All</option>
+                <option value="electronics">Electronics</option>
+                <option value="fashion">Fashion</option>
+                <option value="books">Books</option>
+                <option value="accessories">Accessories</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- PRODUCTS -->
+    <div id="productList" class="products"></div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>Made by Madhav</p>
+    <p>UID - 24BDA70095</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
